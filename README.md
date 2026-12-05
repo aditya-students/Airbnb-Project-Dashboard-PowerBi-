@@ -2,7 +2,7 @@
 
 An interactive **Power BI dashboard** that analyses Airbnb **listings, hosts, prices, and guest ratings** across **10 major cities worldwide**. It tells the story of Airbnb's growth lifecycle, shows which cities dominate the market, and compares guest satisfaction at both the **overall** and **detailed** level.
 
-![Dashboard Overview](Page 1 ( Overview).png)
+![Dashboard Overview](Page%201%20%28%20Overview%29.png)
 
 ---
 
@@ -82,7 +82,7 @@ Listings (1) ────────────< Reviews (many)
 
 Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a **New Listings** area chart split by room type (Listings, Private Room, Hotel Room, Shared Room, Entire place). The chart is divided into lifecycle phases: **Introduction, Growth, Maturity, Decline, Re-invent, and Covid-19**.
 
-![Page 1 – Overview](Page 1 ( Overview).png)
+![Page 1 – Overview](Page%201%20%28%20Overview%29.png)
 
 ---
 
@@ -92,7 +92,7 @@ Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a 
 - **Average Price by Room Type** – Hotel room, Entire place, Shared room, Private room.
 - **Ratings (Overall)** – average rating per city, shown as a ranked bar chart.
 
-![Page 2 – Ratings (Overall)](page2-ratings-overall.png)
+![Page 2 – Ratings (Overall)](Page%202%20%28%20Ratings%20%29%20with%20overall%20chart.png)
 
 ---
 
@@ -100,7 +100,7 @@ Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a 
 
 Toggling to the detailed view replaces the overall chart with a **heatmap matrix** of **Accuracy, Cleanliness, Communication, Location, and Value** ratings per city, so strengths and weaknesses are easy to spot.
 
-![Page 2 – Ratings (Detailed)](page2-ratings-detailed.png)
+![Page 2 – Ratings (Detailed)](Page%202%20%28%20Ratings%20with%20Detailed%20Chart%20%29.png)
 
 > **Note:** The **Overall Rating ⭐** and **Detailed Ratings 🔍** buttons on the left switch between the two views using bookmarks.
 
@@ -171,11 +171,16 @@ The following **DAX measures** were built in the `Listings` table:
 
 ```
 ├── README.md
-├── Airbnb_Dashboard.pbix        # Power BI report file           
-    ├── page1-overview.png
-    ├── page2-ratings-overall.png
-    └── page2-ratings-detailed.png
+├── Airbnb_Dashboard.pbix                           # Power BI report file
+├── data/                                           # Dataset files (or link to the source)
+├── Page 1 ( Overview).png
+├── Page 2 ( Ratings ) with overall chart.png
+└── Page 2 ( Ratings with Detailed Chart ).png
 ```
+
+> Rename the files and folders above to match your actual repo.
+
+---
 
 
 ## **🔮 Future Improvements**
@@ -191,7 +196,6 @@ The following **DAX measures** were built in the `Listings` table:
 ## **👤 Author**
 
 **Aditya Bhosale**
-
 
 ---
 
