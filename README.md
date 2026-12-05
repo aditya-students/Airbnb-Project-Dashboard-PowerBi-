@@ -82,7 +82,7 @@ Listings (1) ────────────< Reviews (many)
 
 Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a **New Listings** area chart split by room type (Listings, Private Room, Hotel Room, Shared Room, Entire place). The chart is divided into lifecycle phases: **Introduction, Growth, Maturity, Decline, Re-invent, and Covid-19**.
 
-![Page 1 – Overview](images/page1-overview.png)
+![Page 1 – Overview](page1-overview.png)
 
 ---
 
@@ -92,7 +92,7 @@ Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a 
 - **Average Price by Room Type** – Hotel room, Entire place, Shared room, Private room.
 - **Ratings (Overall)** – average rating per city, shown as a ranked bar chart.
 
-![Page 2 – Ratings (Overall)](images/page2-ratings-overall.png)
+![Page 2 – Ratings (Overall)](page2-ratings-overall.png)
 
 ---
 
@@ -100,7 +100,7 @@ Headline **KPI cards** (Listings, Cities, Hosts, Property Types, Reviews) and a 
 
 Toggling to the detailed view replaces the overall chart with a **heatmap matrix** of **Accuracy, Cleanliness, Communication, Location, and Value** ratings per city, so strengths and weaknesses are easy to spot.
 
-![Page 2 – Ratings (Detailed)](images/page2-ratings-detailed.png)
+![Page 2 – Ratings (Detailed)](page2-ratings-detailed.png)
 
 > **Note:** The **Overall Rating ⭐** and **Detailed Ratings 🔍** buttons on the left switch between the two views using bookmarks.
 
@@ -171,9 +171,7 @@ The following **DAX measures** were built in the `Listings` table:
 
 ```
 ├── README.md
-├── Airbnb_Dashboard.pbix        # Power BI report file
-├── data/                        # Dataset files (or link to the source)
-└── images/
+├── Airbnb_Dashboard.pbix        # Power BI report file           
     ├── page1-overview.png
     ├── page2-ratings-overall.png
     └── page2-ratings-detailed.png
